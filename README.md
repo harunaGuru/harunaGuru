@@ -3,17 +3,22 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=harunaguru&label=Profile%20views&color=0e75b6&style=flat" alt="harunaguru" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=harunaguru" alt="harunaguru" /></a> </p>
+<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=harunaguru" alt="harunaguru" /></a> </p> -->
+<p align="left">
+  <a href="https://github.com/harunaguru">
+    <img src="https://gitshine.com/trophy?username=harunaguru" alt="GitHub Trophies" />
+  </a>
+</p>
 
 - 🔭 I’m currently working on an **RAG AGENT SYSTEM EVALUATION**
 
 - 🌱 I’m currently learning **Docker**
 
-- 👯 I’m looking to collaborate on **Frontend Projects**
+- 👯 I’m looking to collaborate on **Frontend, Backend or Fullstack Projects**
 
 - 🤝 I’m looking for help with **DevOps**
 
-- 👨‍💻 All of my projects are available at [https://www.guruswork.shop](https://www.guruswork.shop)
+- 👨‍💻 All of my projects are available at [https://www.guruswork.shop](https://haruna-web.netlify.app)
 
 - 💬 Ask me about **React, Next.Js, Phyton, Nodejs, Expressjs, Fastapi, Typescript and TailwindCss**
 
