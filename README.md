@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=harunaguru" alt="harunaguru" /></a> </p>
 
-- 🔭 I’m currently working on **Multi-Vendor Ecommerce App**
+- 🔭 I’m currently working on an **RAG AGENT SYSTEM EVALUATION**
 
 - 🌱 I’m currently learning **Docker**
 
