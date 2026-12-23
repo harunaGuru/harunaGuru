@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Dauda Oladipupo Haruna</h1>
-<h3 align="center">A passionate frontend developer from Nigeria</h3>
+<h3 align="center">A passionate Fullstack developer from Nigeria</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=harunaguru&label=Profile%20views&color=0e75b6&style=flat" alt="harunaguru" /> </p>
 
@@ -15,7 +15,7 @@
 
 - 👨‍💻 All of my projects are available at [https://www.guruswork.shop](https://www.guruswork.shop)
 
-- 💬 Ask me about **React, Next.Js, Typescript and TailwindCss**
+- 💬 Ask me about **React, Next.Js, Phyton, Nodejs, Expressjs, Fastapi, Typescript and TailwindCss**
 
 - 📫 How to reach me **haruna.dauda123@gmail.com**
 
